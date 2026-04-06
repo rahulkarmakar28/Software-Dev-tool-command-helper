@@ -1,6 +1,4 @@
-
-
-# Kubernetes Complete Guide (Kind + kubectl)
+# ☸️ Kubernetes Complete Guide (Kind + kubectl)
 
 This guide covers everything from **cluster setup → deployments → advanced operations**.
 
