@@ -337,7 +337,7 @@ node_modules
 
 ---
 
-# Real-world Architecture (Your Case)
+# Real-world Architecture
 
 For your microservices:
 

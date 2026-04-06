@@ -310,7 +310,7 @@ clear
 
 ---
 
-# Real-world Usage (Your Case)
+# Real-world Usage 
 
 You will use Linux for:
 
